@@ -1,0 +1,12 @@
+{"id":"94b9f9ff-1d89-49e5-8bda-83e66900f357",
+"questions":[{"id":"3cf265ad-e9c1-4500-a5c3-67d1e50fe657",
+"title":"3 + 3 = ?","choices":["2","3","6"],
+"goodChoice":"6","points":50},
+{"id":"995fd44f-fc2e-4ec3-9fa4-9cfe8fd1c9b1",
+"title":"2 + 2 = ?","choices":["2","4","5"],
+"goodChoice":"4","points":50},
+{"id":"b610747c-0d53-4ce1-9b0a-4af0d5598289",
+"title":"Capital of France?",
+"choices":["London","Paris","Berlin"],
+"goodChoice":"Paris","points":30}],
+"answers":[],"players":[]}
